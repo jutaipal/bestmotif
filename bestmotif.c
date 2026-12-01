@@ -132,10 +132,10 @@ short int normalized_pwm_init (struct normalized_pwm *i, char *name, short int w
     (*i).width = width;
     (*i).max_counts = initial_value;
     (*i).fraction = malloc(sizeof(double *) * (5 + contacts * 12) + 5);
-    (*i).information_content = malloc(sizeof(double) * maximum_width + 5);
-    (*i).position_score = malloc(sizeof(double) * maximum_width + 5);
-    (*i).original_position = malloc(sizeof(short int) * maximum_width + 5);
-    (*i).total_counts_for_column = malloc(sizeof(long int) * maximum_width + 5);
+    (*i).information_content = malloc(sizeof(double) * (maximum_width + 5));
+    (*i).position_score = malloc(sizeof(double) * (maximum_width + 5));
+    (*i).original_position = malloc(sizeof(short int) * (maximum_width + 5));
+    (*i).total_counts_for_column = malloc(sizeof(long int) * (maximum_width + 5));
 
     for (counter = 0; counter < 5 + contacts * 12; counter++)
     {
